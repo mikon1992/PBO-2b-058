@@ -1,0 +1,2 @@
+Main-Class: id.ac.polban.service.RumahSakit
+Class-Path: gson-2.14.0.jar

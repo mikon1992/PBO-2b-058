@@ -1,0 +1,191 @@
+[
+  {
+    "id": "A-1",
+    "nama": "Makan",
+    "umur": 19,
+    "gejala": "ingin mati",
+    "rawatInap": false
+  },
+  {
+    "id": "RS-001",
+    "nama": "Budi Santoso",
+    "umur": 35,
+    "gejala": "Demam Tinggi",
+    "rawatInap": true
+  },
+  {
+    "id": "RS-002",
+    "nama": "Siti Aminah",
+    "umur": 28,
+    "gejala": "Batuk Kering",
+    "rawatInap": false
+  },
+  {
+    "id": "RS-003",
+    "nama": "Andi Irawan",
+    "umur": 45,
+    "gejala": "Sesak Napas",
+    "rawatInap": true
+  },
+  {
+    "id": "RS-004",
+    "nama": "Rina Melati",
+    "umur": 12,
+    "gejala": "Diare",
+    "rawatInap": false
+  },
+  {
+    "id": "RS-005",
+    "nama": "Joko Susilo",
+    "umur": 60,
+    "gejala": "Nyeri Dada",
+    "rawatInap": true
+  },
+  {
+    "id": "RS-006",
+    "nama": "Ayu Lestari",
+    "umur": 22,
+    "gejala": "Pusing Berlebih",
+    "rawatInap": false
+  },
+  {
+    "id": "RS-007",
+    "nama": "Bagus Prakoso",
+    "umur": 50,
+    "gejala": "Patah Tulang Kaki",
+    "rawatInap": true
+  },
+  {
+    "id": "RS-008",
+    "nama": "Dewi Sartika",
+    "umur": 31,
+    "gejala": "Asam Lambung",
+    "rawatInap": false
+  },
+  {
+    "id": "RS-009",
+    "nama": "Hendra Wijaya",
+    "umur": 40,
+    "gejala": "Tipes",
+    "rawatInap": true
+  },
+  {
+    "id": "RS-010",
+    "nama": "Lilis Suganda",
+    "umur": 18,
+    "gejala": "Flu dan Radang",
+    "rawatInap": false
+  },
+  {
+    "id": "RS-011",
+    "nama": "Muhammad Rizky",
+    "umur": 25,
+    "gejala": "Demam Berdarah (DBD)",
+    "rawatInap": true
+  },
+  {
+    "id": "RS-012",
+    "nama": "Nurul Hidayah",
+    "umur": 55,
+    "gejala": "Hipertensi",
+    "rawatInap": false
+  },
+  {
+    "id": "RS-013",
+    "nama": "Dimas Anggara",
+    "umur": 8,
+    "gejala": "Cacar Air",
+    "rawatInap": false
+  },
+  {
+    "id": "RS-014",
+    "nama": "Ratna Galih",
+    "umur": 70,
+    "gejala": "Stroke Ringan",
+    "rawatInap": true
+  },
+  {
+    "id": "RS-015",
+    "nama": "Teguh Pambudi",
+    "umur": 38,
+    "gejala": "Infeksi Saluran Kemih",
+    "rawatInap": false
+  },
+  {
+    "id": "RS-016",
+    "nama": "Eka Saputri",
+    "umur": 29,
+    "gejala": "Keracunan Makanan",
+    "rawatInap": true
+  },
+  {
+    "id": "RS-017",
+    "nama": "Fajar Sidiq",
+    "umur": 15,
+    "gejala": "Luka Bakar Ringan",
+    "rawatInap": false
+  },
+  {
+    "id": "RS-018",
+    "nama": "Sri Wahyuni",
+    "umur": 62,
+    "gejala": "Diabetes Mellitus",
+    "rawatInap": true
+  },
+  {
+    "id": "RS-019",
+    "nama": "Reza Rahadian",
+    "umur": 27,
+    "gejala": "Migrain Parah",
+    "rawatInap": false
+  },
+  {
+    "id": "RS-020",
+    "nama": "Putri Maharani",
+    "umur": 33,
+    "gejala": "Operasi Usus Buntu",
+    "rawatInap": true
+  },
+  {
+    "id": "RS-021",
+    "nama": "Agus Setiawan",
+    "umur": 48,
+    "gejala": "Batu Ginjal",
+    "rawatInap": true
+  },
+  {
+    "id": "RS-022",
+    "nama": "Maya Wulan",
+    "umur": 21,
+    "gejala": "Alergi Obat",
+    "rawatInap": false
+  },
+  {
+    "id": "RS-023",
+    "nama": "Surya Darma",
+    "umur": 75,
+    "gejala": "Pneumonia",
+    "rawatInap": true
+  },
+  {
+    "id": "RS-024",
+    "nama": "Gita Savitri",
+    "umur": 19,
+    "gejala": "Anemia",
+    "rawatInap": false
+  },
+  {
+    "id": "RS-025",
+    "nama": "Bima Sakti",
+    "umur": 36,
+    "gejala": "Cedera Kepala Ringan",
+    "rawatInap": true
+  },
+  {
+    "id": "RS-26",
+    "nama": "Fahri",
+    "umur": 50,
+    "gejala": "Diabetes",
+    "rawatInap": true
+  }
+]
