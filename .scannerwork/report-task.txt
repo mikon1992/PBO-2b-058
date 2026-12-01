@@ -1,0 +1,6 @@
+organization=mikon1992
+projectKey=mikon1992_PBO-2b-058
+serverUrl=https://sonarcloud.io
+dashboardUrl=https://sonarcloud.io/dashboard?id=mikon1992_PBO-2b-058
+ceTaskId=AaIx3CxvObzVgTC7vRk9
+ceTaskUrl=https://sonarcloud.io/api/ce/task?id=AaIx3CxvObzVgTC7vRk9
